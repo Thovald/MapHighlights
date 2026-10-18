@@ -228,7 +228,7 @@ local HIGHLIGHT_INFO = {
         },
         overrides = {
             iconShow = true,
-            iconAlpha = 1,
+            iconAlpha = 0.5,
             iconScale = 1.1,
             iconStyle = 3,
             iconTexture = 3,
@@ -245,7 +245,7 @@ local HIGHLIGHT_INFO = {
         },
         overrides = {
             iconShow = true,
-            iconAlpha = 1,
+            iconAlpha = 0.5,
             iconScale = 1.2,
             iconStyle = 3,
             iconTexture = 3,
