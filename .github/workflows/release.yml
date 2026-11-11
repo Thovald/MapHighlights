@@ -19,7 +19,7 @@ jobs:
           fetch-depth: 0
       
       - name: Package addon
-        uses: BigWigsMods/packager@v2
+        uses: BigWigsMods/packager@v7
         with:
           args: -g mainline
         env:
