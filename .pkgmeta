@@ -16,9 +16,9 @@ externals:
   Libs/AceLocale-3.0:
     url: https://repos.wowace.com/wow/ace3/trunk/AceLocale-3.0
   Libs/LibSharedMedia-3.0:
-    url: https://repos.wowace.com/wow/libsharedmedia-3-0/trunk/libsharedmedia-3-0
+    url: https://repos.curseforge.com/wow/libsharedmedia-3-0/trunk/LibSharedMedia-3.0
   Libs/AceGUI-3.0-SharedMediaWidgets:
-    url: https://repos.wowace.com/wow/ace-gui-3-0-shared-media-widgets/trunk/ace-gui-3-0-shared-media-widgets
+    url: https://repos.curseforge.com/wow/ace-gui-3-0-shared-media-widgets/trunk/AceGUI-3.0-SharedMediaWidgets
 
 ignore:
   - .github
