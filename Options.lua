@@ -158,6 +158,8 @@ local HIGHLIGHT_ORDER = {
     {
         groupId = "Other",
         childIds = {
+            "bigTreasure",
+            "airdrop",
             "scrapHeap_active",
             "scrapHeap_inactive",
             "greedyEmissary",
@@ -424,6 +426,30 @@ local HIGHLIGHT_INFO = {
     --         textShow = true,
     --     },
     -- },
+    bigTreasure = {
+        name = L["Big Treasure"],
+        textures = {
+            "VignetteLootElite",
+        },
+        overrides = {
+            animStyle = 1,
+            animPlayback = 2,
+            textShow = true,
+            animShow = true,
+            textColor = {0.90, 0.90, 0.90},
+        },
+    },
+    airdrop = {
+        name = L["Supply Drop"],
+        textures = {
+            "Vehicle-Air-Occupied",
+        },
+        overrides = {
+            animShow = true,
+            animStyle = 4,
+            animPlayback = 4,
+        },
+    },
 }
 
 ------------------

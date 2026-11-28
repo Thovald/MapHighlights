@@ -98,6 +98,8 @@ L["S.C.R.A.P. Heap (active)"] = "S.C.R.A.P. 더미 (활성)"
 L["S.C.R.A.P. Heap (inactive)"] = "S.C.R.A.P. 더미 (비활성)"
 L["Treasure Goblin Spawn"] = "보물 고블린 출현"
 L["Ritual Site"] = "의식 지점"
+L["Big Treasure"] = "귀중한 보물 상자"
+L["Supply Drop"] = "에어드랍"
 
 L["checkbox_playerLocation"] = "플레이어 위치 강조"
 L["descr_playerLocation"] = "지도를 열거나 마우스 클릭 시 위치 화살표를 강조합니다."

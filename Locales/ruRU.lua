@@ -98,6 +98,8 @@ L["S.C.R.A.P. Heap (active)"] = "Гора ХЛАМа (активна)"
 L["S.C.R.A.P. Heap (inactive)"] = "Гора ХЛАМа (неактивна)"
 L["Treasure Goblin Spawn"] = "Появление алчного гоблина"
 L["Ritual Site"] = "Место ритуала"
+L["Big Treasure"] = "Ценный сундук"
+L["Supply Drop"] = "Айрдроп"
 
 L["checkbox_playerLocation"] = "Подсветка игрока"
 L["descr_playerLocation"] = "Подсвечивает стрелку вашего местоположения при открытии карты и нажатии кнопки мыши."

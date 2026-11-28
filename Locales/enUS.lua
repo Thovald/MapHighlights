@@ -96,6 +96,8 @@ L["S.C.R.A.P. Heap (active)"] = true
 L["S.C.R.A.P. Heap (inactive)"] = true
 L["Treasure Goblin Spawn"] = true
 L["Ritual Site"] = true
+L["Big Treasure"] = true
+L["Supply Drop"] = true
 
 L["checkbox_playerLocation"] = "Highlight Player Location"
 L["descr_playerLocation"] = "Highlights the location arrow when opening the map and on mouse clicks."
