@@ -1,5 +1,5 @@
-## Interface: 120105
-## Version: 1.1.24
+## Interface: 120107
+## Version: 1.1.25
 ## Title: Map Highlights
 ## Notes: Customizable Highlights to make certain icons on the World Map easier to see.|n|n/maphl or /maphighlights
 ## Author: Thovald
